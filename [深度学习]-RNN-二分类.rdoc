@@ -9,4 +9,3 @@
 4) 针对基本特征u_b采用（W_b, b_b）针对rnn输出特征u_h采用(W_h, b_h)并联合sigmoid函数将两组结果映射为0~1的值域空间的向量u_B和u_H
 5）concate这两个向量u_B和u_H，u = [u_B, u_H]
 6) 再使用一组(W,b)， softmax(Wu+b)->y, 损失函数采用的cross_entropy
-ax^{2} + by^{2} + c = 0
