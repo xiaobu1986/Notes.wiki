@@ -1,0 +1,2 @@
+1. 采用Recurrent Neural Network建模sequence数据抽取特征，然后关联二分类任务，端到端学习
+
